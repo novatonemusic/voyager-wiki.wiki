@@ -1,0 +1,6 @@
+- What the heck is GitHub and Git? https://docs.github.com/en/get-started
+- How to format using markdown: https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis
+- Adding or editing a page: https://docs.github.com/en/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages
+- Adding more things to a page: https://docs.github.com/en/communities/documenting-your-project-with-wikis/editing-wiki-content
+- What is Novatone? still figuring this one out
+- What is Voyager? https://novatone.org/voyagerstory
