@@ -6,4 +6,4 @@ _Sonorii, 53674_
 ***
 
 - Voyager: The Story
-  - Prologue: The Sonoreans
+  - [Prologue: The Sonoreans](https://github.com/novatonemusic/voyager-wiki/wiki/Prologue:-The-Sonoreans)
